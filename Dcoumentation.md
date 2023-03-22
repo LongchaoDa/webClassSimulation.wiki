@@ -8,363 +8,363 @@ Epics and User Stories:
 
 **Epic 1: Conduct legal research for the website, implement necessary changes, perform testing and resolve any issues that arise.**
 
-User Story 1: As a user of the website, I want to be confident that the website is legally compliant, so that I can trust the information and services provided.<br/>
-Priority: High<br/>
-Effort: High<br/>
-Story Points: 8<br/>
-Positive Acceptance Criteria: <br/>
-All legal requirements are met and updated regularly.
-Clear and concise legal policies are presented to the user.
-All relevant legal documents are accessible from the website.<br/>
-Negative Acceptance Criteria:<br/>
-Legal compliance is not up-to-date or incomplete.
-Legal policies are unclear and confusing.
-Relevant legal documents are difficult to locate or not available on the website.
+User Story 1: As a user of the website, I want to be confident that the website is legally compliant, so that I can trust the information and services provided.
+* Priority: High
+* Effort: High
+* Story Points: 8
+* Positive Acceptance Criteria: 
+  * All legal requirements are met and updated regularly.
+  * Clear and concise legal policies are presented to the user.
+  * All relevant legal documents are accessible from the website.<br/>
+* Negative Acceptance Criteria:<br/>
+  * Legal compliance is not up-to-date or incomplete.
+  * Legal policies are unclear and confusing.
+  * Relevant legal documents are difficult to locate or not available on the website.
 
 User Story 2: As a user of the website, I want the website to be easy to use and navigate, so that I can find the information I need quickly and easily.<br/>
-Priority: High<br/>
-Effort: High<br/>
-Story Points: 8<br/>
-Positive Acceptance Criteria:<br/>
-The website is easy to navigate and search for information.
-The website is user-friendly and responsive.
-The website provides a clear hierarchy of information.<br/>
-Negative Acceptance Criteria:<br/>
-The website is difficult to navigate and search for information.
-The website is not user-friendly or responsive.
-The website provides a confusing hierarchy of information.
+* Priority: High<br/>
+* Effort: High<br/>
+* Story Points: 8<br/>
+* Positive Acceptance Criteria:<br/>
+* The website is easy to navigate and search for information.
+* The website is user-friendly and responsive.
+* The website provides a clear hierarchy of information.<br/>
+* Negative Acceptance Criteria:<br/>
+* The website is difficult to navigate and search for information.
+* The website is not user-friendly or responsive.
+* The website provides a confusing hierarchy of information.
 
 User Story 3: As a user of the website, I want the website to be secure and protect my personal information, so that I can trust that my data is safe.<br/>
-Priority: High<br/>
-Effort: High<br/>
-Story Points: 13<br/>
-Positive Acceptance Criteria:<br/>
-Personal information is stored securely and is encrypted when necessary.
-Strong passwords are enforced and users are prompted to update their passwords periodically.
-The website has proper authentication and authorization mechanisms.<br/>
-Negative Acceptance Criteria:<br/>
-Personal information is stored insecurely or not encrypted when necessary.
-Weak passwords are accepted or users are not prompted to update their passwords.
-The website has improper authentication and authorization mechanisms.
+* Priority: High<br/>
+* Effort: High<br/>
+* Story Points: 13<br/>
+* Positive Acceptance Criteria:<br/>
+* Personal information is stored securely and is encrypted when necessary.
+* Strong passwords are enforced and users are prompted to update their passwords periodically.
+* The website has proper authentication and authorization mechanisms.<br/>
+* Negative Acceptance Criteria:<br/>
+* Personal information is stored insecurely or not encrypted when necessary.
+* Weak passwords are accepted or users are not prompted to update their passwords.
+* The website has improper authentication and authorization mechanisms.
 
 User Story 4: As a user of the website, I want any legal issues to be resolved quickly and efficiently, so that I can continue to use the website without any interruptions.<br/>
-Priority: Medium<br/>
-Effort: Medium<br/>
-Story Points: 8<br/>
-Positive Acceptance Criteria:<br/>
-Any legal issues are resolved within an acceptable time frame.
-The user is notified of any legal issues and the steps being taken to resolve them.
-The website remains operational during the resolution process.<br/>
-Negative Acceptance Criteria:<br/>
-Legal issues are not resolved within an acceptable time frame.
-The user is not notified of any legal issues or the steps being taken to resolve them.
-The website becomes unavailable during the resolution process.
+* Priority: Medium<br/>
+* Effort: Medium<br/>
+* Story Points: 8<br/>
+* Positive Acceptance Criteria:<br/>
+* Any legal issues are resolved within an acceptable time frame.
+* The user is notified of any legal issues and the steps being taken to resolve them.
+* The website remains operational during the resolution process.<br/>
+* Negative Acceptance Criteria:<br/>
+* Legal issues are not resolved within an acceptable time frame.
+* The user is not notified of any legal issues or the steps being taken to resolve them.
+* The website becomes unavailable during the resolution process.
 
 **Epic 2: Conduct research and implement internationalization features for the website, perform testing and resolve any issues that arise.**
 
 5.) As a website user, I want to be able to view the website in my preferred language, so that I can understand the content and navigate the site easily.
-Priority: medium
-Effort: low-medium (depending on # of languages and using chatGPT)
-Story Points: 3
-Positive acceptance criteria:
-The website includes a language selector that allows the user to choose their preferred language.
-The website content is available in multiple languages.
-The selected language is saved and remembered for future visits.
-The website navigation and functionality are also translated into the selected language.
-Negative acceptance criteria:
-The language selector is difficult to find or use.
-The translation of the content is inaccurate or incomplete.
-The selected language does not persist across pages or visits.
-The website navigation and functionality are not translated into the selected language.
+* Priority: medium
+* Effort: low-medium (depending on # of languages and using chatGPT)
+* Story Points: 3
+* Positive acceptance criteria:
+* The website includes a language selector that allows the user to choose their preferred language.
+* The website content is available in multiple languages.
+* The selected language is saved and remembered for future visits.
+* The website navigation and functionality are also translated into the selected language.
+* Negative acceptance criteria:
+* The language selector is difficult to find or use.
+* The translation of the content is inaccurate or incomplete.
+* The selected language does not persist across pages or visits.
+* The website navigation and functionality are not translated into the selected language.
 
 6.) As a website user, I want to be able to switch between languages easily, so that I can compare content or switch to my preferred language if I accidentally change it.
-Priority: low
-Effort: medium
-Story Points: 3
-Positive acceptance criteria:
-The website includes a clear and easy-to-use language switcher.
-The language switcher is accessible from all pages of the website.
-The language switcher retains the user's selected language preference.
-Switching languages updates the website content and navigation accordingly.
-Negative acceptance criteria:
-The language switcher is difficult to locate or use.
-Switching languages causes errors or disrupts the user's experience.
-The selected language preference is not retained.
-The language switcher is not available on all pages of the website.
+* Priority: low
+* Effort: medium
+* Story Points: 3
+* Positive acceptance criteria:
+* The website includes a clear and easy-to-use language switcher.
+* The language switcher is accessible from all pages of the website.
+* The language switcher retains the user's selected language preference.
+* Switching languages updates the website content and navigation accordingly.
+* Negative acceptance criteria:
+* The language switcher is difficult to locate or use.
+* Switching languages causes errors or disrupts the user's experience.
+* The selected language preference is not retained.
+* The language switcher is not available on all pages of the website.
 
 7.) As a non-native English speaker, I want the internationalization features to be accurately translated, so that I can trust the information presented on the website.
-Priority: high
-Effort: medium (must verify across multiple sources)
-Story Points: 5
-Positive acceptance criteria:
-The website content is accurately and completely translated into the selected language.
-The translation is reviewed by a professional translator or native speaker.
-The translation is updated regularly to ensure accuracy.
-Negative acceptance criteria:
-The translation is incomplete or inaccurate, leading to confusion or incorrect information.
-The translation is not updated regularly, leading to outdated or incorrect information.
-The translation is automated and not reviewed by a professional translator or native speaker.
+* Priority: high
+* Effort: medium (must verify across multiple sources)
+* Story Points: 5
+* Positive acceptance criteria:
+* The website content is accurately and completely translated into the selected language.
+* The translation is reviewed by a professional translator or native speaker.
+* The translation is updated regularly to ensure accuracy.
+* Negative acceptance criteria:
+* The translation is incomplete or inaccurate, leading to confusion or incorrect information.
+* The translation is not updated regularly, leading to outdated or incorrect information.
+* The translation is automated and not reviewed by a professional translator or native speaker.
 
 8.) As a user with accessibility needs, I want the internationalization features to be accessible and compatible with assistive technologies, so that I can use the website without barriers.
-Priority: low
-Effort: medium
-Story Points: 3
-Positive acceptance criteria:
-The internationalization features are compatible with assistive technologies like screen readers.
-The website is designed with accessibility in mind, following WCAG 2.1 guidelines.
-The user can navigate the website using keyboard-only controls.
-The website is optimized for low-vision users with high-contrast options and resizable text.
-Negative acceptance criteria:
-The internationalization features are not compatible with assistive technologies.
-The website is not designed with accessibility in mind, making it difficult to use for users with disabilities.
-The user cannot navigate the website using keyboard-only controls.
-The website is not optimized for low-vision users, making it difficult to read.
+* Priority: low
+* Effort: medium
+* Story Points: 3
+* Positive acceptance criteria:
+* The internationalization features are compatible with assistive technologies like screen readers.
+* The website is designed with accessibility in mind, following WCAG 2.1 guidelines.
+* The user can navigate the website using keyboard-only controls.
+* The website is optimized for low-vision users with high-contrast options and resizable text.
+* Negative acceptance criteria:
+* The internationalization features are not compatible with assistive technologies.
+* The website is not designed with accessibility in mind, making it difficult to use for users with disabilities.
+* The user cannot navigate the website using keyboard-only controls.
+* The website is not optimized for low-vision users, making it difficult to read.
 
 **Epic 3: Conduct SEO research, implement changes, perform testing and resolve any issues that arise.**
 
 9.) As a user searching for information on a particular topic, I want the website to appear at the top of my search results, so that I can easily find relevant information.
-priority: High
-effort: high
-Story Points: 8
-Positive acceptance criteria:
-The website appears as one of the top search results for the user's query.
-The website's content is optimized for search engines with relevant keywords.
-The website has a high domain authority and backlinks from reputable sources.
-Negative acceptance criteria:
-The website does not appear in the top search results for the user's query.
-The website's content is not optimized for search engines with relevant keywords.
-The website has a low domain authority and few backlinks from reputable sources.
+* priority: High
+* effort: high
+* Story Points: 8
+* Positive acceptance criteria:
+* The website appears as one of the top search results for the user's query.
+* The website's content is optimized for search engines with relevant keywords.
+* The website has a high domain authority and backlinks from reputable sources.
+* Negative acceptance criteria:
+* The website does not appear in the top search results for the user's query.
+* The website's content is not optimized for search engines with relevant keywords.
+* The website has a low domain authority and few backlinks from reputable sources.
 
 10.) As a user looking for a specific product or service, I want the website to be optimized with relevant keywords, so that I can quickly find what I'm looking for.
-Priority: medium
-effort: medium
-Story Points: 3
-Positive acceptance criteria:
-The website's homepage prominently displays categories of products or services for easy navigation.
-The website's search function allows users to easily find products or services using relevant keywords.
-The website's product or service pages contain detailed information and clear calls-to-action.
-Negative acceptance criteria:
-The website's homepage does not clearly display categories of products or services for easy navigation.
-The website's search function does not allow users to easily find products or services using relevant keywords.
-The website's product or service pages lack detailed information and clear calls-to-action.
+* Priority: medium
+* effort: medium
+* Story Points: 3
+* Positive acceptance criteria:
+* The website's homepage prominently displays categories of products or services for easy navigation.
+* The website's search function allows users to easily find products or services using relevant keywords.
+* The website's product or service pages contain detailed information and clear calls-to-action.
+* Negative acceptance criteria:
+* The website's homepage does not clearly display categories of products or services for easy navigation.
+* The website's search function does not allow users to easily find products or services using relevant keywords.
+* The website's product or service pages lack detailed information and clear calls-to-action.
 
 11.) As a user navigating the website, I want the page titles and descriptions to accurately reflect the content of each page, so that I can quickly determine whether the page is relevant to my search.
-Priority: medium
-effort: medium
-Story Points: 3
-Positive acceptance criteria:
-Each page on the website has a clear and accurate title that reflects the content of the page.
-The descriptions of each page accurately summarize the content of the page.
-The titles and descriptions of each page are optimized for search engines.
-Negative acceptance criteria:
-The titles of each page on the website are unclear or irrelevant to the content of the page.
-The descriptions of each page are inaccurate or do not summarize the content of the page.
-The titles and descriptions of each page are not optimized for search engines.
+* Priority: medium
+* effort: medium
+* Story Points: 3
+* Positive acceptance criteria:
+* Each page on the website has a clear and accurate title that reflects the content of the page.
+* The descriptions of each page accurately summarize the content of the page.
+* The titles and descriptions of each page are optimized for search engines.
+* Negative acceptance criteria:
+* The titles of each page on the website are unclear or irrelevant to the content of the page.
+* The descriptions of each page are inaccurate or do not summarize the content of the page.
+* The titles and descriptions of each page are not optimized for search engines.
 
 12.) As a user with a slower internet connection, I want the website to be optimized for faster page load times, so that I can access information quickly and easily.
-Priority: low
-effort: high
-Story Points: 5
-Positive acceptance criteria:
-The website's pages load quickly and smoothly for users with slow internet connections.
-The website's images and videos are optimized for faster loading times without sacrificing quality.
-The website uses caching and other techniques to reduce server response times and load content quickly.
-Negative acceptance criteria:
-The website's pages load slowly or fail to load altogether for users with slow internet connections.
-The website's images and videos are not optimized for faster loading times, resulting in long load times and slow browsing experience.
-The website does not use caching or other techniques to reduce server response times, resulting in slow page load times.
+* Priority: low
+* effort: high
+* Story Points: 5
+* Positive acceptance criteria:
+* The website's pages load quickly and smoothly for users with slow internet connections.
+* The website's images and videos are optimized for faster loading times without sacrificing quality.
+* The website uses caching and other techniques to reduce server response times and load content quickly.
+* Negative acceptance criteria:
+* The website's pages load slowly or fail to load altogether for users with slow internet connections.
+* The website's images and videos are not optimized for faster loading times, resulting in long load times and slow browsing experience.
+* The website does not use caching or other techniques to reduce server response times, resulting in slow page load times.
 
 **Epic 4: Conduct web accessibility research, implement changes, perform testing and resolve any issues that arise.**
 
 13.) As a user with visual impairments, I want the website to be designed with high contrast, large text, and alternative text for images, so that I can easily read and access the content.
-Priority: high
-effort: high
-Story Points: 8
-Positive acceptance criteria:
-The website's design uses high contrast colors and large, easy-to-read text.
-All images on the website have alternative text (alt text) for screen readers.
-The website's design follows WCAG guidelines for accessibility, including contrast ratios and font sizes.
-Negative acceptance criteria:
-The website's design does not use high contrast colors or large, easy-to-read text.
-Some images on the website do not have alternative text (alt text) for screen readers.
-The website's design does not follow WCAG guidelines for accessibility, including contrast ratios and font sizes.
+* Priority: high
+* effort: high
+* Story Points: 8
+* Positive acceptance criteria:
+* The website's design uses high contrast colors and large, easy-to-read text.
+* All images on the website have alternative text (alt text) for screen readers.
+* The website's design follows WCAG guidelines for accessibility, including contrast ratios and font sizes.
+* Negative acceptance criteria:
+* The website's design does not use high contrast colors or large, easy-to-read text.
+* Some images on the website do not have alternative text (alt text) for screen readers.
+* The website's design does not follow WCAG guidelines for accessibility, including contrast ratios and font sizes.
 
 14.) As a user who relies on a screen reader, I want the website to be designed with semantic HTML, proper headings, and descriptive link text, so that I can navigate the site and access information using my assistive technology.
-Priority: medium
-effort: high
-Story Points: 8
-Positive acceptance criteria:
-The website's HTML is semantic, using proper headings and descriptive link text.
-The website's design includes landmarks and skip links for screen reader users to navigate the site more easily.
-The website's design follows WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
-Negative acceptance criteria:
-The website's HTML is not semantic, using improper headings and unhelpful link text.
-The website's design does not include landmarks or skip links for screen reader users to navigate the site more easily.
-The website's design does not follow WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
+* Priority: medium
+* effort: high
+* Story Points: 8
+* Positive acceptance criteria:
+* The website's HTML is semantic, using proper headings and descriptive link text.
+* The website's design includes landmarks and skip links for screen reader users to navigate the site more easily.
+* The website's design follows WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
+* Negative acceptance criteria:
+* The website's HTML is not semantic, using improper headings and unhelpful link text.
+* The website's design does not include landmarks or skip links for screen reader users to navigate the site more easily.
+* The website's design does not follow WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
 
 15.) As a user with cognitive or learning disabilities, I want the website to be designed with clear, concise language, simple layouts, and consistent navigation, so that I can easily understand and use the site.
-Priority: medium
-Effort: medium
-Story Points: 5
-Positive acceptance criteria:
-The website's language is clear, concise, and easy to understand.
-The website's design uses simple layouts and consistent navigation.
-The website's design includes features like tooltips and explanatory text to aid understanding.
-Negative acceptance criteria:
-The website's language is complex or difficult to understand.
-The website's design uses confusing layouts and inconsistent navigation.
-The website's design does not include features to aid understanding, like tooltips or explanatory text.
+* Priority: medium
+* Effort: medium
+* Story Points: 5
+* Positive acceptance criteria:
+* The website's language is clear, concise, and easy to understand.
+* The website's design uses simple layouts and consistent navigation.
+* The website's design includes features like tooltips and explanatory text to aid understanding.
+* Negative acceptance criteria:
+* The website's language is complex or difficult to understand.
+* The website's design uses confusing layouts and inconsistent navigation.
+* The website's design does not include features to aid understanding, like tooltips or explanatory text.
 
 16.) As a user with mobility impairments, I want the website to be designed with keyboard navigation and easy-to-use forms, so that I can easily navigate and interact with the site.
-Priority: medium
-effort: medium
-Story Points: 5
-Positive acceptance criteria:
-The website's design includes keyboard navigation for users who cannot use a mouse.
-The website's forms are easy to use and do not require precise mouse movements.
-The website's design follows WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
-Negative acceptance criteria:
-The website's design does not include keyboard navigation for users who cannot use a mouse.
-The website's forms are difficult to use and require precise mouse movements.
-The website's design does not follow WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
+* Priority: medium
+* effort: medium
+* Story Points: 5
+* Positive acceptance criteria:
+* The website's design includes keyboard navigation for users who cannot use a mouse.
+* The website's forms are easy to use and do not require precise mouse movements.
+* The website's design follows WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
+* Negative acceptance criteria:
+* The website's design does not include keyboard navigation for users who cannot use a mouse.
+* The website's forms are difficult to use and require precise mouse movements.
+* The website's design does not follow WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
 
 **Epic 5: Develop a responsive content template and homepage for the website.**
 
 17.) As a user accessing the website on different devices, I want the website to be optimized for viewing on different screen sizes, including mobile, so that I can easily navigate and access information on my device.
-Priority: high
-Effort: medium
-Story Points: 5
-Positive:
-Website content is easily accessible and readable on different screen sizes, including desktop, tablet, and mobile devices.
-Navigation menu and other interactive elements are responsive and adjust to different screen sizes.
-Images and other media are optimized for quick loading on all devices.
-Negative:
-Website content is difficult to read and navigate on small screens, causing users to zoom in and scroll around to access information.
-Navigation menu and other interactive elements are not responsive, making it difficult for users to access content on certain devices.
-Images and other media take a long time to load, causing slow page load times and frustration for users.
+* Priority: high
+* Effort: medium
+* Story Points: 5
+* Positive:
+* Website content is easily accessible and readable on different screen sizes, including desktop, tablet, and mobile devices.
+* Navigation menu and other interactive elements are responsive and adjust to different screen sizes.
+* Images and other media are optimized for quick loading on all devices.
+* Negative:
+* Website content is difficult to read and navigate on small screens, causing users to zoom in and scroll around to access information.
+* Navigation menu and other interactive elements are not responsive, making it difficult for users to access content on certain devices.
+* Images and other media take a long time to load, causing slow page load times and frustration for users.
 
 18.) As a user searching for information on the website, I want the homepage to be 
 well-organized and visually appealing, so that I can easily find the information I need.
-Priority: medium
-Effort: medium
-Story Points: 5
-Positive:
-Homepage content is clearly organized and easy to scan, with headings and visual cues to guide users to relevant information.
-Website design is visually appealing and engaging, with appropriate use of colors, images, and typography.
-Important information is prominently displayed on the homepage, making it easy for users to find what they are looking for.
-Negative:
-Homepage content is cluttered and disorganized, making it difficult for users to find relevant information.
-Website design is unappealing or outdated, causing users to have a negative impression of the website.
-Important information is buried or hard to find on the homepage, causing frustration for users.
+* Priority: medium
+* Effort: medium
+* Story Points: 5
+* Positive:
+* Homepage content is clearly organized and easy to scan, with headings and visual cues to guide users to relevant information.
+* Website design is visually appealing and engaging, with appropriate use of colors, images, and typography.
+* Important information is prominently displayed on the homepage, making it easy for users to find what they are looking for.
+* Negative:
+* Homepage content is cluttered and disorganized, making it difficult for users to find relevant information.
+* Website design is unappealing or outdated, causing users to have a negative impression of the website.
+* Important information is buried or hard to find on the homepage, causing frustration for users.
 
 19.) As a user who values usability, I want the website to be designed with clear and intuitive navigation, so that I can easily find my way around the site and access the information I need.
-Priority: medium
-Effort: high
-Story Points: 8
-Positive:
-Navigation menu is clearly labeled and easy to understand, with logical categories and subcategories.
-Links and buttons are prominently displayed and labeled with clear, concise text.
-Site search function is easily accessible and returns relevant results for user queries.
-Negative:
-Navigation menu is confusing or illogical, making it difficult for users to find what they are looking for.
-Links and buttons are poorly labeled or hard to find, causing frustration for users.
-Site search function returns irrelevant or incomplete results, making it difficult for users to find the information they need.
+* Priority: medium
+* Effort: high
+* Story Points: 8
+* Positive:
+* Navigation menu is clearly labeled and easy to understand, with logical categories and subcategories.
+* Links and buttons are prominently displayed and labeled with clear, concise text.
+* Site search function is easily accessible and returns relevant results for user queries.
+* Negative:
+* Navigation menu is confusing or illogical, making it difficult for users to find what they are looking for.
+* Links and buttons are poorly labeled or hard to find, causing frustration for users.
+* Site search function returns irrelevant or incomplete results, making it difficult for users to find the information they need.
 
 20.) As a user who values a consistent brand image, I want the website to be designed with a cohesive visual style that aligns with the brand's values and messaging, so that I can easily recognize and trust the website as a reliable source of information.
-Priority: high
-Effort: high
-Story Points: 8
-Positive:
-Website design and branding is consistent across all pages, with a clear and recognizable visual identity.
-Images and other visual elements are on-brand and aligned with the brand's messaging and values.
-Website content is written in a consistent tone and voice that aligns with the brand's messaging and values.
-Negative:
-Website design and branding is inconsistent or unrecognizable, causing confusion or mistrust among users.
-Images and other visual elements are off-brand or irrelevant, causing users to question the credibility of the website.
-Website content is written in an inconsistent tone or voice that doesn't align with the brand's messaging and values, causing confusion or mistrust among users.
+* Priority: high
+* Effort: high
+* Story Points: 8
+* Positive:
+* Website design and branding is consistent across all pages, with a clear and recognizable visual identity.
+* Images and other visual elements are on-brand and aligned with the brand's messaging and values.
+* Website content is written in a consistent tone and voice that aligns with the brand's messaging and values.
+* Negative:
+* Website design and branding is inconsistent or unrecognizable, causing confusion or mistrust among users.
+* Images and other visual elements are off-brand or irrelevant, causing users to question the credibility of the website.
+* Website content is written in an inconsistent tone or voice that doesn't align with the brand's messaging and values, causing confusion or mistrust among users.
 
 **Epic 6: Implement GDPR requirements with Google Analytics using Consent API and Javascript.**
 
 21.) User Story: As a website user, I want to be able to choose whether or not to share my personal data with the website, so that I can have control over my privacy.
-Priority: High
-Effort: Medium
-Story Points: 5
-Positive Acceptance Criteria:
-A clear and easy-to-understand option to opt-in or opt-out of data sharing on the website
-The website must not force users to opt-in or opt-out of data sharing to use the website's basic functionalities
-User data should not be collected until consent is given
-Negative Acceptance Criteria:
-Users are forced to share their personal data in order to use the website
-The opt-in or opt-out option is difficult to find or confusing to understand
-The website collects user data before consent is given
+* Priority: High
+* Effort: Medium
+* Story Points: 5
+* Positive Acceptance Criteria:
+* A clear and easy-to-understand option to opt-in or opt-out of data sharing on the website
+* The website must not force users to opt-in or opt-out of data sharing to use the website's basic functionalities
+* User data should not be collected until consent is given
+* Negative Acceptance Criteria:
+* Users are forced to share their personal data in order to use the website
+* The opt-in or opt-out option is difficult to find or confusing to understand
+* The website collects user data before consent is given
 
 22.) As a website owner, I want to ensure that I comply with GDPR requirements, so that I can avoid any potential legal issues and maintain the trust of my users.
-Priority: High
-Effort: High
-Story Points: 8
-Positive Acceptance Criteria:
-The website must display a clear and easy-to-understand privacy policy that includes GDPR compliance
-All user data must be collected and processed in accordance with GDPR regulations
-The website must have a process in place to handle user data requests, such as deletion or access requests
-Negative Acceptance Criteria:
-The website does not display a privacy policy that includes GDPR compliance
-User data is collected or processed in ways that violate GDPR regulations
-There is no process in place to handle user data requests
+* Priority: High
+* Effort: High
+* Story Points: 8
+* Positive Acceptance Criteria:
+* The website must display a clear and easy-to-understand privacy policy that includes GDPR compliance
+* All user data must be collected and processed in accordance with GDPR regulations
+* The website must have a process in place to handle user data requests, such as deletion or access requests
+* Negative Acceptance Criteria:
+* The website does not display a privacy policy that includes GDPR compliance
+* User data is collected or processed in ways that violate GDPR regulations
+* There is no process in place to handle user data requests
 
 23.) As a website developer, I want to be able to implement the GDPR requirements easily and efficiently, so that I can save time and resources.
-Priority: Medium
-Effort: Low
-Story Points: 3
-Positive Acceptance Criteria:
-Clear documentation and guidelines for implementing GDPR requirements
-Easy-to-use tools and resources to help with GDPR compliance
-Code changes required to implement GDPR requirements are minimal and do not affect website performance
-Negative Acceptance Criteria:
-No documentation or guidelines are available for implementing GDPR requirements
-The tools and resources provided are difficult to use or do not work as intended
-Code changes required to implement GDPR requirements are extensive and negatively impact website performance
+* Priority: Medium
+* Effort: Low
+* Story Points: 3
+* Positive Acceptance Criteria:
+* Clear documentation and guidelines for implementing GDPR requirements
+* Easy-to-use tools and resources to help with GDPR compliance
+* Code changes required to implement GDPR requirements are minimal and do not affect website performance
+* Negative Acceptance Criteria:
+* No documentation or guidelines are available for implementing GDPR requirements
+* The tools and resources provided are difficult to use or do not work as intended
+* Code changes required to implement GDPR requirements are extensive and negatively impact website performance
 
 
 24.) As a website user, I want to be able to easily understand and manage my consent choices, so that I can have transparency and control over my personal data.
-Priority: Medium
-Effort: Medium
-Story Points: 5
-Positive Acceptance Criteria:
-A clear and easy-to-understand interface for managing consent choices
-Users are able to easily change their consent choices at any time
-The website provides a clear explanation of what data is being collected and why
-Negative Acceptance Criteria:
-The interface for managing consent choices is confusing or difficult to use
-Users are not able to change their consent choices once they have been made
-The website does not provide any explanation of what data is being collected or why
+* Priority: Medium
+* Effort: Medium
+* Story Points: 5
+* Positive Acceptance Criteria:
+* A clear and easy-to-understand interface for managing consent choices
+* Users are able to easily change their consent choices at any time
+* The website provides a clear explanation of what data is being collected and why
+* Negative Acceptance Criteria:
+* The interface for managing consent choices is confusing or difficult to use
+* Users are not able to change their consent choices once they have been made
+* The website does not provide any explanation of what data is being collected or why
 
 **Epic 7: Develop and perform testing with automated tests that can be used to measure site performance in the browser using Playwright**
 
 25.) As a website owner, I want to ensure that my website performs well and quickly, so that I can provide a positive user experience.
-Priority: High
-Effort: High
-Story Points: 8
-Positive Acceptance Criteria:
-Website should load in under 3 seconds
-Pages should be optimized for speed
-Website should be responsive and work well on different devices
-Negative Acceptance Criteria:
-Pages should not take more than 5 seconds to load
-Website should not have broken links
-Website should not crash under heavy traffic
+* Priority: High
+* Effort: High
+* Story Points: 8
+* Positive Acceptance Criteria:
+* Website should load in under 3 seconds
+* Pages should be optimized for speed
+* Website should be responsive and work well on different devices
+* Negative Acceptance Criteria:
+* Pages should not take more than 5 seconds to load
+* Website should not have broken links
+* Website should not crash under heavy traffic
 
 26.) As a website developer, I want to be able to test the website performance quickly and efficiently, so that I can identify and fix any issues.
-Priority: High
-Effort: Medium
-Story Points: 5
-Positive Acceptance Criteria:
-Automated tests should be available to measure website performance
-Tests should provide accurate and reliable results
-Tests should be easily executed and automated
-Negative Acceptance Criteria:
-Testing should not take more than 30 minutes to complete
-Tests should not provide inaccurate or unreliable results
-Tests should not require manual intervention to execute
+* Priority: High
+* Effort: Medium
+* Story Points: 5
+* Positive Acceptance Criteria:
+* Automated tests should be available to measure website performance
+* Tests should provide accurate and reliable results
+* Tests should be easily executed and automated
+* Negative Acceptance Criteria:
+* Testing should not take more than 30 minutes to complete
+* Tests should not provide inaccurate or unreliable results
+* Tests should not require manual intervention to execute
 
 27.) As a website tester, I want to be able to run automated tests that accurately measure website performance, so that I can ensure that the website is functioning optimally.
 Priority: High
