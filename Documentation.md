@@ -260,7 +260,7 @@ well-organized and visually appealing, so that I can easily find the information
 19.) As a user who values usability, I want the website to be designed with clear and intuitive navigation, so that I can easily find my way around the site and access the information I need.
 * Priority: medium
 * Effort: high
-* Story Points: 8
+* Story Points: 13
 * Positive:
 * Navigation menu is clearly labeled and easy to understand, with logical categories and subcategories.
 * Links and buttons are prominently displayed and labeled with clear, concise text.
