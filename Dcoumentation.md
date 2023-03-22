@@ -367,297 +367,297 @@ well-organized and visually appealing, so that I can easily find the information
 * Tests should not require manual intervention to execute
 
 27.) As a website tester, I want to be able to run automated tests that accurately measure website performance, so that I can ensure that the website is functioning optimally.
-Priority: High
-Effort: Medium
-Story Points: 5
-Positive Acceptance Criteria:
-Automated tests should be available to measure website performance
-Tests should provide accurate and reliable results
-Tests should be easily executed and automated
-Negative Acceptance Criteria:
-Testing should not take more than 30 minutes to complete
-Tests should not provide inaccurate or unreliable results
-Tests should not require manual intervention to execute
+* Priority: High
+* Effort: Medium
+* Story Points: 5
+* Positive Acceptance Criteria:
+* Automated tests should be available to measure website performance
+* Tests should provide accurate and reliable results
+* Tests should be easily executed and automated
+* Negative Acceptance Criteria:
+* Testing should not take more than 30 minutes to complete
+* Tests should not provide inaccurate or unreliable results
+* Tests should not require manual intervention to execute
 
 28.) As a website user, I want the website to load quickly and be easy to use, so that I can find the information I need without any delays or difficulties.
-Priority: High
-Effort Medium
-Story Points: 5
-Positive Acceptance Criteria:
-Website should load in under 3 seconds
-Navigation should be intuitive and easy to use
-Pages should be optimized for speed and readability
-Negative Acceptance Criteria:
-Pages should not take more than 5 seconds to load
-Navigation should not be confusing or difficult to use
-Pages should not have broken links or errors
+* Priority: High
+* Effort Medium
+* Story Points: 5
+* Positive Acceptance Criteria:
+* Website should load in under 3 seconds
+* Navigation should be intuitive and easy to use
+* Pages should be optimized for speed and readability
+* Negative Acceptance Criteria:
+* Pages should not take more than 5 seconds to load
+* Navigation should not be confusing or difficult to use
+* Pages should not have broken links or errors
 
 **Epic 8: Set up a deployment that all members of your team can see to view the progress of the sprint**
 
 29.) As a team member, I want to be able to view the progress of the sprint easily and quickly, so that I can stay up-to-date with the project status.
-Priority: Medium
-Effort: Low
-Story Points: 3
-Positive Acceptance Criteria:
-The progress of the sprint is visible to all team members in real-time.
-The sprint progress is updated regularly with new information.
-The progress of the sprint is easily accessible via a centralized dashboard.
-Negative Acceptance Criteria:
-The sprint progress is not visible in real-time.
-The progress of the sprint is not updated regularly.
-The progress of the sprint is not easily accessible.
+* Priority: Medium
+* Effort: Low
+* Story Points: 3
+* Positive Acceptance Criteria:
+* The progress of the sprint is visible to all team members in real-time.
+* The sprint progress is updated regularly with new information.
+* The progress of the sprint is easily accessible via a centralized dashboard.
+* Negative Acceptance Criteria:
+* The sprint progress is not visible in real-time.
+* The progress of the sprint is not updated regularly.
+* The progress of the sprint is not easily accessible.
 
 30.) As a project manager, I want to be able to track the progress of the project easily, so that I can identify any potential issues and adjust accordingly.
-Priority: High
-Effort: High
-Story Points: 8
-Positive Acceptance Criteria:
-The progress of the project is easily trackable through a centralized dashboard.
-Project milestones and deadlines are clearly displayed.
-The dashboard includes alerts for any potential issues or delays.
-Negative Acceptance Criteria:
-The progress of the project is not trackable through a centralized dashboard.
-Project milestones and deadlines are not displayed clearly.
-The dashboard does not include alerts for potential issues or delays.
+* Priority: High
+* Effort: High
+* Story Points: 8
+* Positive Acceptance Criteria:
+* The progress of the project is easily trackable through a centralized dashboard.
+* Project milestones and deadlines are clearly displayed.
+* The dashboard includes alerts for any potential issues or delays.
+* Negative Acceptance Criteria:
+* The progress of the project is not trackable through a centralized dashboard.
+* Project milestones and deadlines are not displayed clearly.
+* The dashboard does not include alerts for potential issues or delays.
 
 31.) As a team member, I want to be able to access the deployment easily and efficiently, so that I can save time and avoid any unnecessary delays.
-Priority: High
-Effort: low
-Story Points: 3
-Positive Acceptance Criteria:
-Access to the deployment is streamlined and efficient.
-Deployment changes are made quickly and accurately.
-The deployment process is documented for easy reference.
-Negative Acceptance Criteria:
-Access to the deployment is slow and inefficient.
-Deployment changes are slow or inaccurate.
-The deployment process is not documented, making it difficult to replicate.
+* Priority: High
+* Effort: low
+* Story Points: 3
+* Positive Acceptance Criteria:
+* Access to the deployment is streamlined and efficient.
+* Deployment changes are made quickly and accurately.
+* The deployment process is documented for easy reference.
+* Negative Acceptance Criteria:
+* Access to the deployment is slow and inefficient.
+* Deployment changes are slow or inaccurate.
+* The deployment process is not documented, making it difficult to replicate.
 
 32.) As a team member, I want to be able to collaborate easily with other team members, so that we can work together efficiently and effectively.
-Priority level: Medium
-Story points: 3
-Positive acceptance criteria:
-The website includes collaboration tools, such as a chat feature or shared document editing, to facilitate teamwork among team members.
-The website's user interface is designed with collaboration in mind, making it easy for team members to find and interact with each other.
-The website allows for easy sharing and editing of project-related files and documents.
-Negative acceptance criteria:
-Collaboration tools are not included or are difficult to use, hindering teamwork among team members.
-The website's user interface is not conducive to collaboration, making it difficult for team members to communicate and work together effectively.
-Sharing and editing of project-related files and documents is cumbersome or prone to errors.
+* Priority level: Medium
+* Story points: 3
+* Positive acceptance criteria:
+* The website includes collaboration tools, such as a chat feature or shared document editing, to facilitate teamwork among team members.
+* The website's user interface is designed with collaboration in mind, making it easy for team members to find and interact with each other.
+* The website allows for easy sharing and editing of project-related files and documents.
+* Negative acceptance criteria:
+* Collaboration tools are not included or are difficult to use, hindering teamwork among team members.
+* The website's user interface is not conducive to collaboration, making it difficult for team members to communicate and work together effectively.
+* Sharing and editing of project-related files and documents is cumbersome or prone to errors.
 
 **Epic 9: Measure deployment times and research ways to improve them and implement measurable improvements**
 
 33.) As a website owner, I want to ensure that deployment times are as fast as possible, so that my website can remain competitive and up-to-date.
-Priority Level: High
-Effort: High
-Story Points: 8
-Positive Acceptance Criteria:
-Deployment times are reduced by at least 50%.
-The website remains stable and accessible during the deployment process.
-The deployment process is completed without any errors or issues.
-Negative Acceptance Criteria:
-Deployment times remain the same or increase.
-The website experiences downtime or performance issues during the deployment process.
-The deployment process results in errors or issues that affect the website's functionality.
+* Priority Level: High
+* Effort: High
+* Story Points: 8
+* Positive Acceptance Criteria:
+* Deployment times are reduced by at least 50%.
+* The website remains stable and accessible during the deployment process.
+* The deployment process is completed without any errors or issues.
+* Negative Acceptance Criteria:
+* Deployment times remain the same or increase.
+* The website experiences downtime or performance issues during the deployment process.
+* The deployment process results in errors or issues that affect the website's functionality.
 
 34.) As a website developer, I want to be able to measure deployment times accurately, so that I can identify any bottlenecks and improve the deployment process.
-Priority Level: Medium
-Effort: Low
-Story Points: 5
-Positive Acceptance Criteria:
-Deployment times can be accurately measured and tracked.
-Bottlenecks in the deployment process are identified and addressed.
-The deployment process is improved and deployment times are reduced.
-Negative Acceptance Criteria:
-Deployment times cannot be accurately measured or tracked.
-Bottlenecks in the deployment process are not identified or addressed.
-The deployment process is not improved and deployment times remain the same or increase.
+* Priority Level: Medium
+* Effort: Low
+* Story Points: 5
+* Positive Acceptance Criteria:
+* Deployment times can be accurately measured and tracked.
+* Bottlenecks in the deployment process are identified and addressed.
+* The deployment process is improved and deployment times are reduced.
+* Negative Acceptance Criteria:
+* Deployment times cannot be accurately measured or tracked.
+* Bottlenecks in the deployment process are not identified or addressed.
+* The deployment process is not improved and deployment times remain the same or increase.
 
 35.) As a website tester, I want to ensure that deployments are performed properly and without any issues, so that the website remains stable and accessible to users.
-Priority Level: High
-Effort: Medium
-Story Points: 8
-Positive Acceptance Criteria:
-Deployments are performed without any errors or issues.
-The website remains stable and accessible to users during and after the deployment process.
-Any issues that arise during the deployment process are identified and resolved quickly.
-Negative Acceptance Criteria:
-Deployments result in errors or issues that affect the website's functionality.
-The website experiences downtime or performance issues during or after the deployment process.
-Issues that arise during the deployment process are not identified or resolved in a timely manner.
+* Priority Level: High
+* Effort: Medium
+* Story Points: 8
+* Positive Acceptance Criteria:
+* Deployments are performed without any errors or issues.
+* The website remains stable and accessible to users during and after the deployment process.
+* Any issues that arise during the deployment process are identified and resolved quickly.
+* Negative Acceptance Criteria:
+* Deployments result in errors or issues that affect the website's functionality.
+* The website experiences downtime or performance issues during or after the deployment process.
+* Issues that arise during the deployment process are not identified or resolved in a timely manner.
 
 36.) As a team member, I want to be able to collaborate with other team members on improving deployment times, so that we can work together efficiently and effectively.
-Priority Level: Low
-Effort: Low
-Story Points: 2
-Positive Acceptance Criteria:
-Team members can collaborate and share ideas on improving the deployment process.
-Suggestions and ideas are considered and implemented where appropriate.
-The deployment process is improved and deployment times are reduced.
-Negative Acceptance Criteria:
-Team members are unable to collaborate effectively on improving the deployment process.
-Suggestions and ideas are not considered or implemented.
-The deployment process remains the same or becomes more inefficient.
+* Priority Level: Low
+* Effort: Low
+* Story Points: 2
+* Positive Acceptance Criteria:
+* Team members can collaborate and share ideas on improving the deployment process.
+* Suggestions and ideas are considered and implemented where appropriate.
+* The deployment process is improved and deployment times are reduced.
+* Negative Acceptance Criteria:
+* Team members are unable to collaborate effectively on improving the deployment process.
+* Suggestions and ideas are not considered or implemented.
+* The deployment process remains the same or becomes more inefficient.
 
 **Epic 10: Measure automated test times and research ways to improve them and implement measurable improvements**
 
 37.) As a website owner, I want to ensure that automated tests are performed quickly and efficiently, so that I can maintain the quality of the website.
-Priority level: High
-Effort: Medium
-Story points: 5
-Positive acceptance criteria:
-Automated tests are executed within the expected time frame.
-The automated tests cover all critical functionalities of the website.
-The results of automated tests are accurate and reliable.
-Negative acceptance criteria:
-The automated tests take longer than expected to execute.
-The automated tests do not cover all critical functionalities of the website.
-The results of automated tests are inaccurate or unreliable.
+* Priority level: High
+* Effort: Medium
+* Story points: 5
+* Positive acceptance criteria:
+* Automated tests are executed within the expected time frame.
+* The automated tests cover all critical functionalities of the website.
+* The results of automated tests are accurate and reliable.
+* Negative acceptance criteria:
+* The automated tests take longer than expected to execute.
+* The automated tests do not cover all critical functionalities of the website.
+* The results of automated tests are inaccurate or unreliable.
 
 38.) As a website developer, I want to be able to measure automated test times accurately, so that I can identify any bottlenecks and improve the testing process.
-Priority level: Medium
-Story points: 3
-Effort: Medium
-Positive acceptance criteria:
-Automated test times are accurately measured and recorded.
-Bottlenecks in the automated testing process are identified and documented.
-Improvements to the automated testing process are implemented based on the measurements and analysis.
-Negative acceptance criteria:
-Automated test times are not accurately measured or recorded.
-Bottlenecks in the automated testing process are not identified or documented.
-No improvements to the automated testing process are implemented based on the measurements and analysis.
+* Priority level: Medium
+* Story points: 3
+* Effort: Medium
+* Positive acceptance criteria:
+* Automated test times are accurately measured and recorded.
+* Bottlenecks in the automated testing process are identified and documented.
+* Improvements to the automated testing process are implemented based on the measurements and analysis.
+* Negative acceptance criteria:
+* Automated test times are not accurately measured or recorded.
+* Bottlenecks in the automated testing process are not identified or documented.
+* No improvements to the automated testing process are implemented based on the measurements and analysis.
 
 39.) As a website tester, I want to ensure that automated tests are performed properly and without any issues, so that we can catch any bugs or errors before they affect the website.
-Priority level: High
-Effort: Medium
-Story points: 5
-Positive acceptance criteria:
-Automated tests are executed without any issues or errors.
-All critical functionalities of the website are covered by automated tests.
-Any bugs or errors found during automated testing are reported and resolved promptly.
-Negative acceptance criteria:
-Automated tests encounter issues or errors during execution.
-Critical functionalities of the website are not covered by automated tests.
-Bugs or errors found during automated testing are not reported or resolved promptly.
+* Priority level: High
+* Effort: Medium
+* Story points: 5
+* Positive acceptance criteria:
+* Automated tests are executed without any issues or errors.
+* All critical functionalities of the website are covered by automated tests.
+* Any bugs or errors found during automated testing are reported and resolved promptly.
+* Negative acceptance criteria:
+* Automated tests encounter issues or errors during execution.
+* Critical functionalities of the website are not covered by automated tests.
+* Bugs or errors found during automated testing are not reported or resolved promptly.
 
 40.) As a team member, I want to be able to collaborate with other team members on improving automated tests, so that we can work together efficiently and effectively.
-Priority level: Medium
-Effort: Low
-Story points: 3
-Positive acceptance criteria:
-Collaboration between team members on improving automated tests is facilitated and encouraged.
-Suggestions for improvements to the automated testing process are discussed and evaluated.
-The automated testing process is continually improved based on collaboration and feedback from team members.
-Negative acceptance criteria:
-Collaboration between team members on improving automated tests is hindered or discouraged.
-Suggestions for improvements to the automated testing process are not discussed or evaluated.
-The automated testing process remains unchanged despite collaboration and feedback from team members.
+* Priority level: Medium
+* Effort: Low
+* Story points: 3
+* Positive acceptance criteria:
+* Collaboration between team members on improving automated tests is facilitated and encouraged.
+* Suggestions for improvements to the automated testing process are discussed and evaluated.
+* The automated testing process is continually improved based on collaboration and feedback from team members.
+* Negative acceptance criteria:
+* Collaboration between team members on improving automated tests is hindered or discouraged.
+* Suggestions for improvements to the automated testing process are not discussed or evaluated.
+* The automated testing process remains unchanged despite collaboration and feedback from team members.
 
 **Epic 11: Create easy-to-understand and reliable instructions for installing the project on the developers mac or Windows computer**
 
 41.) As a new team member, I want to be able to easily install the project on my computer, so that I can start working on it as soon as possible.
-Priority: High
-Effort: Medium
-Story Points: 5
-Positive Acceptance Criteria:
-Clear and concise instructions for installation are provided.
-The installation process can be completed within 30 minutes.
-All necessary software dependencies and configurations are clearly documented.
-Negative Acceptance Criteria:
-The installation process takes more than 1 hour to complete.
-There are no clear instructions provided for the installation process.
-The necessary software dependencies and configurations are not clearly documented.
+* Priority: High
+* Effort: Medium
+* Story Points: 5
+* Positive Acceptance Criteria:
+* Clear and concise instructions for installation are provided.
+* The installation process can be completed within 30 minutes.
+* All necessary software dependencies and configurations are clearly documented.
+* Negative Acceptance Criteria:
+* The installation process takes more than 1 hour to complete.
+* There are no clear instructions provided for the installation process.
+* The necessary software dependencies and configurations are not clearly documented.
 
 42.) As a project manager, I want to ensure that all team members can easily install the project on their computers, so that we can maintain a consistent development environment.
-Priority: High
-Effort: Medium
-Story Points: 8
-Positive Acceptance Criteria:
-The installation process is documented in a clear and concise manner.
-All team members can successfully complete the installation process within 30 minutes.
-Any necessary software dependencies and configurations are clearly documented and included in the installation instructions.
-Negative Acceptance Criteria:
-Team members encounter errors or issues during the installation process.
-The installation process takes more than 1 hour to complete.
-The necessary software dependencies and configurations are not included in the installation instructions.
+* Priority: High
+* Effort: Medium
+* Story Points: 8
+* Positive Acceptance Criteria:
+* The installation process is documented in a clear and concise manner.
+* All team members can successfully complete the installation process within 30 minutes.
+* Any necessary software dependencies and configurations are clearly documented and included in the installation instructions.
+* Negative Acceptance Criteria:
+* Team members encounter errors or issues during the installation process.
+* The installation process takes more than 1 hour to complete.
+* The necessary software dependencies and configurations are not included in the installation instructions.
 
 43.) As a website developer, I want to have clear and concise instructions for installing the project, so that I can avoid any unnecessary errors or issues during the installation process.
-Priority: Medium
-Effort: Medium
-Story Points: 3
-Positive Acceptance Criteria:
-The installation process is documented in a clear and concise manner.
-The installation instructions include any necessary software dependencies and configurations.
-The installation process can be completed within 30 minutes.
-Negative Acceptance Criteria:
-The installation instructions are unclear or incomplete.
-The installation process takes more than 1 hour to complete.
-Necessary software dependencies and configurations are not included in the installation instructions.
+* Priority: Medium
+* Effort: Medium
+* Story Points: 3
+* Positive Acceptance Criteria:
+* The installation process is documented in a clear and concise manner.
+* The installation instructions include any necessary software dependencies and configurations.
+* The installation process can be completed within 30 minutes.
+* Negative Acceptance Criteria:
+* The installation instructions are unclear or incomplete.
+* The installation process takes more than 1 hour to complete.
+* Necessary software dependencies and configurations are not included in the installation instructions.
 
 44.) As a team member, I want to have access to reliable documentation for installing the project, so that I can refer to it whenever I need to.
-Priority: Low
-Effort: Low
-Story Points: 2
-Positive Acceptance Criteria:
-Documentation for the installation process is easily accessible.
-The documentation is up-to-date and accurate.
-Any necessary software dependencies and configurations are included in the documentation.
-Negative Acceptance Criteria:
-The documentation is difficult to find or not available.
-The documentation is out-of-date or inaccurate.
-Necessary software dependencies and configurations are not included in the documentation.
+* Priority: Low
+* Effort: Low
+* Story Points: 2
+* Positive Acceptance Criteria:
+* Documentation for the installation process is easily accessible.
+* The documentation is up-to-date and accurate.
+* Any necessary software dependencies and configurations are included in the documentation.
+* Negative Acceptance Criteria:
+* The documentation is difficult to find or not available.
+* The documentation is out-of-date or inaccurate.
+* Necessary software dependencies and configurations are not included in the documentation.
 
 **Epic 12: Create easy-to-understand instructions and scripts to deploy the project and if necessary how to set up the development server**
 
 45.) As a project manager, I want to ensure that the deployment process is streamlined and easy to follow, so that we can deploy updates quickly and efficiently.
-Priority level: High
-Effort: Medium
-Story points: 8
-Positive acceptance criteria:
-The deployment process should be fully documented and easily accessible to all team members.
-The deployment process should be automated as much as possible, with clear and concise instructions for any manual steps.
-The deployment process should be reliable and consistent across different environments and platforms.
-Negative acceptance criteria:
-Any manual steps in the deployment process should be prone to error or inconsistencies.
-The deployment process should be time-consuming or require too much effort to complete.
-The deployment process should be difficult to follow or understand.
+* Priority level: High
+* Effort: Medium
+* Story points: 8
+* Positive acceptance criteria:
+* The deployment process should be fully documented and easily accessible to all team members.
+* The deployment process should be automated as much as possible, with clear and concise instructions for any manual steps.
+* The deployment process should be reliable and consistent across different environments and platforms.
+* Negative acceptance criteria:
+* Any manual steps in the deployment process should be prone to error or inconsistencies.
+* The deployment process should be time-consuming or require too much effort to complete.
+* The deployment process should be difficult to follow or understand.
 
 46.) As a website developer, I want to have clear and concise instructions and scripts for deploying the project, so that I can avoid any unnecessary errors or issues during the deployment process.
-Priority level: Medium
-Effort: Medium
-Story points: 5
-Positive acceptance criteria:
-The deployment instructions should be documented and easily accessible to all team members.
-The deployment scripts should be easy to follow and understand, with clear error handling and recovery mechanisms.
-The deployment scripts should be customizable to fit different environments and platforms.
-Negative acceptance criteria:
-The deployment instructions should be incomplete or missing important steps.
-The deployment scripts should be prone to errors or failures.
-The deployment scripts should be difficult to customize or adapt to different environments.
+* Priority level: Medium
+* Effort: Medium
+* Story points: 5
+* Positive acceptance criteria:
+* The deployment instructions should be documented and easily accessible to all team members.
+* The deployment scripts should be easy to follow and understand, with clear error handling and recovery mechanisms.
+* The deployment scripts should be customizable to fit different environments and platforms.
+* Negative acceptance criteria:
+* The deployment instructions should be incomplete or missing important steps.
+* The deployment scripts should be prone to errors or failures.
+* The deployment scripts should be difficult to customize or adapt to different environments.
 
 47.) As a team member, I want to have access to reliable documentation for deploying the project and setting up the development server, so that I can refer to it whenever I need to.
-Priority level: Low
-Effort: Low
-Story points: 2
-Positive acceptance criteria:
-The deployment and development server setup instructions should be documented and easily accessible to all team members.
-The documentation should be up-to-date and reflect the latest changes to the project.
-The documentation should be comprehensive and cover all necessary steps and configurations.
-Negative acceptance criteria:
-The documentation should be incomplete or missing important steps.
-The documentation should be outdated or not reflect the latest changes to the project.
-The documentation should be difficult to access or navigate.
+* Priority level: Low
+* Effort: Low
+* Story points: 2
+* Positive acceptance criteria:
+* The deployment and development server setup instructions should be documented and easily accessible to all team members.
+* The documentation should be up-to-date and reflect the latest changes to the project.
+* The documentation should be comprehensive and cover all necessary steps and configurations.
+* Negative acceptance criteria:
+* The documentation should be incomplete or missing important steps.
+* The documentation should be outdated or not reflect the latest changes to the project.
+* The documentation should be difficult to access or navigate.
 
 48.) As a website owner, I want to ensure that the deployment process is smooth and easy to follow, so that I can maintain the quality of the website.
-Priority level: High
-Effort: High
-Story points: 8
-Positive acceptance criteria:
-The deployment process should be fully documented and easily accessible to all team members.
-The deployment process should be automated as much as possible, with clear and concise instructions for any manual steps.
-The deployment process should be reliable and consistent across different environments and platforms.
-Negative acceptance criteria:
-Any manual steps in the deployment process should be prone to error or inconsistencies.
-The deployment process should be time-consuming or require too much effort to complete.
-The deployment process should be difficult to follow or understand.
+* Priority level: High
+* Effort: High
+* Story points: 8
+* Positive acceptance criteria:
+* The deployment process should be fully documented and easily accessible to all team members.
+* The deployment process should be automated as much as possible, with clear and concise instructions for any manual steps.
+* The deployment process should be reliable and consistent across different environments and platforms.
+* Negative acceptance criteria:
+* Any manual steps in the deployment process should be prone to error or inconsistencies.
+* The deployment process should be time-consuming or require too much effort to complete.
+* The deployment process should be difficult to follow or understand.
 
