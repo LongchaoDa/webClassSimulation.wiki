@@ -233,7 +233,7 @@ User Story 4: As a user of the website, I want any legal issues to be resolved q
 17.) As a user accessing the website on different devices, I want the website to be optimized for viewing on different screen sizes, including mobile, so that I can easily navigate and access information on my device.
 * Priority: high
 * Effort: medium
-* Story Points: 5
+* Story Points: 8
 * Positive:
 * Website content is easily accessible and readable on different screen sizes, including desktop, tablet, and mobile devices.
 * Navigation menu and other interactive elements are responsive and adjust to different screen sizes.
@@ -245,9 +245,9 @@ User Story 4: As a user of the website, I want any legal issues to be resolved q
 
 18.) As a user searching for information on the website, I want the homepage to be 
 well-organized and visually appealing, so that I can easily find the information I need.
-* Priority: medium
+* Priority: high
 * Effort: medium
-* Story Points: 5
+* Story Points: 8
 * Positive:
 * Homepage content is clearly organized and easy to scan, with headings and visual cues to guide users to relevant information.
 * Website design is visually appealing and engaging, with appropriate use of colors, images, and typography.
