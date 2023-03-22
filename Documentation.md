@@ -47,18 +47,18 @@ User Story 3: As a user of the website, I want the website to be secure and prot
 * Weak passwords are accepted or users are not prompted to update their passwords.
 * The website has improper authentication and authorization mechanisms.
 
-User Story 4: As a user of the website, I want any legal issues to be resolved quickly and efficiently, so that I can continue to use the website without any interruptions.<br/>
-* Priority: Medium<br/>
+User Story 4: As a website owner, I want to make sure the content complies with all copyright laws and properly attributes content belonging to any third party sources.<br/>
+* Priority: High<br/>
 * Effort: Medium<br/>
 * Story Points: 8<br/>
-* Positive Acceptance Criteria:<br/>
-* Any legal issues are resolved within an acceptable time frame.
-* The user is notified of any legal issues and the steps being taken to resolve them.
-* The website remains operational during the resolution process.<br/>
-* Negative Acceptance Criteria:<br/>
-* Legal issues are not resolved within an acceptable time frame.
-* The user is not notified of any legal issues or the steps being taken to resolve them.
-* The website becomes unavailable during the resolution process.
+* Positive Acceptance Criteria:
+* The website content is reviewed to ensure that it complies with all relevant copyright laws and regulations.
+* All content belonging to third-party sources is properly attributed and credited on the website.
+* The website has a clear policy for handling any copyright issues that may arise, including taking prompt action to remove any infringing content upon notification.
+* Negative Acceptance Criteria:
+* The website content is not reviewed for compliance with copyright laws and regulations, potentially leading to legal liabilities.
+* Content belonging to third-party sources is not properly attributed or credited on the website, potentially leading to legal liabilities.
+* The website does not have a clear policy for handling copyright issues, or fails to take prompt action to remove infringing content upon notification, potentially leading to legal liabilities.
 
 **Epic 2: Conduct research and implement internationalization features for the website, perform testing and resolve any issues that arise.**
 
