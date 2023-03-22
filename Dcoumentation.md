@@ -8,54 +8,54 @@ Epics and User Stories:
 
 **Epic 1: Conduct legal research for the website, implement necessary changes, perform testing and resolve any issues that arise.**
 
-User Story 1: As a user of the website, I want to be confident that the website is legally compliant, so that I can trust the information and services provided.
-Priority: High
-Effort: High
-Story Points: 8
-Positive Acceptance Criteria:
+User Story 1: As a user of the website, I want to be confident that the website is legally compliant, so that I can trust the information and services provided.<br/>
+Priority: High<br/>
+Effort: High<br/>
+Story Points: 8<br/>
+Positive Acceptance Criteria: <br/>
 All legal requirements are met and updated regularly.
 Clear and concise legal policies are presented to the user.
-All relevant legal documents are accessible from the website.
-Negative Acceptance Criteria:
+All relevant legal documents are accessible from the website.<br/>
+Negative Acceptance Criteria:<br/>
 Legal compliance is not up-to-date or incomplete.
 Legal policies are unclear and confusing.
 Relevant legal documents are difficult to locate or not available on the website.
 
-User Story 2: As a user of the website, I want the website to be easy to use and navigate, so that I can find the information I need quickly and easily.
-Priority: High
-Effort: High
-Story Points: 8
-Positive Acceptance Criteria:
+User Story 2: As a user of the website, I want the website to be easy to use and navigate, so that I can find the information I need quickly and easily.<br/>
+Priority: High<br/>
+Effort: High<br/>
+Story Points: 8<br/>
+Positive Acceptance Criteria:<br/>
 The website is easy to navigate and search for information.
 The website is user-friendly and responsive.
-The website provides a clear hierarchy of information.
-Negative Acceptance Criteria:
+The website provides a clear hierarchy of information.<br/>
+Negative Acceptance Criteria:<br/>
 The website is difficult to navigate and search for information.
 The website is not user-friendly or responsive.
 The website provides a confusing hierarchy of information.
 
-User Story 3: As a user of the website, I want the website to be secure and protect my personal information, so that I can trust that my data is safe.
-Priority: High
-Effort: High
-Story Points: 13
-Positive Acceptance Criteria:
+User Story 3: As a user of the website, I want the website to be secure and protect my personal information, so that I can trust that my data is safe.<br/>
+Priority: High<br/>
+Effort: High<br/>
+Story Points: 13<br/>
+Positive Acceptance Criteria:<br/>
 Personal information is stored securely and is encrypted when necessary.
 Strong passwords are enforced and users are prompted to update their passwords periodically.
-The website has proper authentication and authorization mechanisms.
-Negative Acceptance Criteria:
+The website has proper authentication and authorization mechanisms.<br/>
+Negative Acceptance Criteria:<br/>
 Personal information is stored insecurely or not encrypted when necessary.
 Weak passwords are accepted or users are not prompted to update their passwords.
 The website has improper authentication and authorization mechanisms.
 
-User Story 4: As a user of the website, I want any legal issues to be resolved quickly and efficiently, so that I can continue to use the website without any interruptions.
-Priority: Medium
-Effort: Medium
-Story Points: 8
-Positive Acceptance Criteria:
+User Story 4: As a user of the website, I want any legal issues to be resolved quickly and efficiently, so that I can continue to use the website without any interruptions.<br/>
+Priority: Medium<br/>
+Effort: Medium<br/>
+Story Points: 8<br/>
+Positive Acceptance Criteria:<br/>
 Any legal issues are resolved within an acceptable time frame.
 The user is notified of any legal issues and the steps being taken to resolve them.
-The website remains operational during the resolution process.
-Negative Acceptance Criteria:
+The website remains operational during the resolution process.<br/>
+Negative Acceptance Criteria:<br/>
 Legal issues are not resolved within an acceptable time frame.
 The user is not notified of any legal issues or the steps being taken to resolve them.
 The website becomes unavailable during the resolution process.
@@ -661,11 +661,3 @@ Any manual steps in the deployment process should be prone to error or inconsist
 The deployment process should be time-consuming or require too much effort to complete.
 The deployment process should be difficult to follow or understand.
 
-
-
-
-
-
-
-
-* * 
