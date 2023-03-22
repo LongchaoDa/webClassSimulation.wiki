@@ -21,18 +21,18 @@ User Story 1: As a user of the website, I want to be confident that the website 
   * Legal policies are unclear and confusing.
   * Relevant legal documents are difficult to locate or not available on the website.
 
-User Story 2: As a user of the website, I want the website to be easy to use and navigate, so that I can find the information I need quickly and easily.<br/>
+User Story 2: As a website owner, I want to conduct legal research to ensure that my website is compliant with all relevant laws and regulations, so that I can avoid any legal liabilities and protect my business.<br/>
 * Priority: High<br/>
 * Effort: High<br/>
-* Story Points: 8<br/>
-* Positive Acceptance Criteria:<br/>
-* The website is easy to navigate and search for information.
-* The website is user-friendly and responsive.
-* The website provides a clear hierarchy of information.<br/>
-* Negative Acceptance Criteria:<br/>
-* The website is difficult to navigate and search for information.
-* The website is not user-friendly or responsive.
-* The website provides a confusing hierarchy of information.
+* Story Points: 13<br/>
+* Positive Acceptance Criteria:
+* The legal research is comprehensive and covers all relevant laws and regulations related to the website's content and operations.
+* The legal research is conducted by qualified professionals with expertise in the relevant legal areas.
+* The legal research results in a clear list of all legal requirements that the website must comply with, along with recommendations for specific changes or actions needed to achieve compliance.
+* Negative Acceptance Criteria:
+* The legal research is incomplete or does not cover all relevant laws and regulations, potentially leaving the website open to legal liabilities.
+* The legal research is conducted by unqualified individuals without proper expertise in the relevant legal areas, potentially leading to incorrect or incomplete findings.
+* The legal research does not result in a clear list of all legal requirements that the website must comply with, or does not provide specific recommendations for achieving compliance, potentially leaving the website open to legal liabilities.
 
 User Story 3: As a user of the website, I want the website to be secure and protect my personal information, so that I can trust that my data is safe.<br/>
 * Priority: High<br/>
