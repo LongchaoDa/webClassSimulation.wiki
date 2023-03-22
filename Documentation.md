@@ -6,7 +6,7 @@ Initiatives:
 
 Epics and User Stories:
 
-**Epic 1: Conduct legal research for the website, implement necessary changes, perform testing and resolve any issues that arise.**
+### **Epic 1: Conduct legal research for the website, implement necessary changes, perform testing and resolve any issues that arise.**
 
 User Story 1: As a user of the website, I want to be confident that the website is legally compliant, so that I can trust the information and services provided.
 * Priority: High
@@ -60,7 +60,7 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 * Content belonging to third-party sources is not properly attributed or credited on the website, potentially leading to legal liabilities.
 * The website does not have a clear policy for handling copyright issues, or fails to take prompt action to remove infringing content upon notification, potentially leading to legal liabilities.
 
-**Epic 2: Conduct research and implement internationalization features for the website, perform testing and resolve any issues that arise.**
+### **Epic 2: Conduct research and implement internationalization features for the website, perform testing and resolve any issues that arise.**
 
 5.) As a website user, I want to be able to view the website in my preferred language, so that I can understand the content and navigate the site easily.
 * Priority: medium
@@ -118,7 +118,7 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 * The user cannot navigate the website using keyboard-only controls.
 * The website is not optimized for low-vision users, making it difficult to read.
 
-**Epic 3: Conduct SEO research, implement changes, perform testing and resolve any issues that arise.**
+### **Epic 3: Conduct SEO research, implement changes, perform testing and resolve any issues that arise.**
 
 * 49.) As a website owner, I want to improve the user experience and navigation on my site by implementing effective internal linking strategies. This includes creating relevant anchor text that leads to other pages on my site, as well as strategically placing links within the content to guide users to related pages.
 * Priority Level: Medium
@@ -186,7 +186,7 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 * The website's images and videos are not optimized for faster loading times, resulting in long load times and slow browsing experience.
 * The website does not use caching or other techniques to reduce server response times, resulting in slow page load times.
 
-**Epic 4: Conduct web accessibility research, implement changes, perform testing and resolve any issues that arise.**
+### **Epic 4: Conduct web accessibility research, implement changes, perform testing and resolve any issues that arise.**
 
 13.) As a user with visual impairments, I want the website to be designed with high contrast, large text, and alternative text for images, so that I can easily read and access the content.
 * Priority: high
@@ -240,7 +240,7 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 * The website's forms are difficult to use and require precise mouse movements.
 * The website's design does not follow WCAG guidelines for accessibility, including proper labeling and ARIA attributes.
 
-**Epic 5: Develop a responsive content template and homepage for the website.**
+### **Epic 5: Develop a responsive content template and homepage for the website.**
 
 17.) As a user accessing the website on different devices, I want the website to be optimized for viewing on different screen sizes, including mobile, so that I can easily navigate and access information on my device.
 * Priority: high
@@ -295,7 +295,7 @@ well-organized and visually appealing, so that I can easily find the information
 * Images and other visual elements are off-brand or irrelevant, causing users to question the credibility of the website.
 * Website content is written in an inconsistent tone or voice that doesn't align with the brand's messaging and values, causing confusion or mistrust among users.
 
-**Epic 6: Implement GDPR requirements with Google Analytics using Consent API and Javascript.**
+### **Epic 6: Implement GDPR requirements with Google Analytics using Consent API and Javascript.**
 
 21.) User Story: As a website user, I want to be able to choose whether or not to share my personal data with the website, so that I can have control over my privacy.
 * Priority: High
@@ -350,7 +350,7 @@ well-organized and visually appealing, so that I can easily find the information
 * Users are not able to change their consent choices once they have been made
 * The website does not provide any explanation of what data is being collected or why
 
-**Epic 7: Develop and perform testing with automated tests that can be used to measure site performance in the browser using Playwright**
+### **Epic 7: Develop and perform testing with automated tests that can be used to measure site performance in the browser using Playwright**
 
 25.) As a website owner, I want to ensure that my website performs well and quickly, so that I can provide a positive user experience.
 * Priority: High
@@ -404,7 +404,7 @@ well-organized and visually appealing, so that I can easily find the information
 * Navigation should not be confusing or difficult to use
 * Pages should not have broken links or errors
 
-**Epic 8: Set up a deployment that all members of your team can see to view the progress of the sprint**
+### **Epic 8: Set up a deployment that all members of your team can see to view the progress of the sprint**
 
 29.) As a team member, I want to be able to view the progress of the sprint easily and quickly, so that I can stay up-to-date with the project status.
 * Priority: Medium
@@ -457,7 +457,7 @@ well-organized and visually appealing, so that I can easily find the information
 * The website's user interface is not conducive to collaboration, making it difficult for team members to communicate and work together effectively.
 * Sharing and editing of project-related files and documents is cumbersome or prone to errors.
 
-**Epic 9: Measure deployment times and research ways to improve them and implement measurable improvements**
+### **Epic 9: Measure deployment times and research ways to improve them and implement measurable improvements**
 
 33.) As a website owner, I want to ensure that deployment times are as fast as possible, so that my website can remain competitive and up-to-date.
 * Priority Level: High
@@ -511,7 +511,7 @@ well-organized and visually appealing, so that I can easily find the information
 * Suggestions and ideas are not considered or implemented.
 * The deployment process remains the same or becomes more inefficient.
 
-**Epic 10: Measure automated test times and research ways to improve them and implement measurable improvements**
+### **Epic 10: Measure automated test times and research ways to improve them and implement measurable improvements**
 
 37.) As a website owner, I want to ensure that automated tests are performed quickly and efficiently, so that I can maintain the quality of the website.
 * Priority level: High
@@ -565,7 +565,7 @@ well-organized and visually appealing, so that I can easily find the information
 * Suggestions for improvements to the automated testing process are not discussed or evaluated.
 * The automated testing process remains unchanged despite collaboration and feedback from team members.
 
-**Epic 11: Create easy-to-understand and reliable instructions for installing the project on the developers mac or Windows computer**
+### **Epic 11: Create easy-to-understand and reliable instructions for installing the project on the developers mac or Windows computer**
 
 41.) As a new team member, I want to be able to easily install the project on my computer, so that I can start working on it as soon as possible.
 * Priority: High
@@ -619,7 +619,7 @@ well-organized and visually appealing, so that I can easily find the information
 * The documentation is out-of-date or inaccurate.
 * Necessary software dependencies and configurations are not included in the documentation.
 
-**Epic 12: Create easy-to-understand instructions and scripts to deploy the project and if necessary how to set up the development server**
+### **Epic 12: Create easy-to-understand instructions and scripts to deploy the project and if necessary how to set up the development server**
 
 45.) As a project manager, I want to ensure that the deployment process is streamlined and easy to follow, so that we can deploy updates quickly and efficiently.
 * Priority level: High
