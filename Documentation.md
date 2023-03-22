@@ -77,33 +77,31 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 * The selected language does not persist across pages or visits.
 * The website navigation and functionality are not translated into the selected language.
 
-6.) As a website user, I want to be able to switch between languages easily, so that I can compare content or switch to my preferred language if I accidentally change it.
-* Priority: low
+6.) As a website developer, I want to use character encoding that supports multiple languages as well as include localized urls and content.
+* Priority: medium
+* Effort: high
+* Story Points: 8
+* Positive Acceptance Criteria:
+* The website is developed using character encoding that supports multiple languages, allowing users to view and interact with the website in their preferred language.
+* Localized URLs are implemented to provide users with clear and easily understandable links that reflect the content and language of each page.
+* Localized content is provided for all major languages, ensuring that users can access and engage with the website regardless of their language or location.
+* Negative Acceptance Criteria:
+* The website is developed using character encoding that does not support multiple languages, resulting in garbled or unreadable text for users viewing the website in a different language.
+* Localized URLs are not implemented, making it difficult for users to navigate the website or understand the content and language of each page.
+* Localized content is not provided for all major languages, potentially limiting the reach and impact of the website in non-English-speaking markets.
+
+7.) As a website owner, I want to ensure symbols, dates, and time formatting are used properly in different languages.
+* Priority: high
 * Effort: medium
 * Story Points: 3
-* Positive acceptance criteria:
-* The website includes a clear and easy-to-use language switcher.
-* The language switcher is accessible from all pages of the website.
-* The language switcher retains the user's selected language preference.
-* Switching languages updates the website content and navigation accordingly.
-* Negative acceptance criteria:
-* The language switcher is difficult to locate or use.
-* Switching languages causes errors or disrupts the user's experience.
-* The selected language preference is not retained.
-* The language switcher is not available on all pages of the website.
-
-7.) As a non-native English speaker, I want the internationalization features to be accurately translated, so that I can trust the information presented on the website.
-* Priority: high
-* Effort: medium (must verify across multiple sources)
-* Story Points: 5
-* Positive acceptance criteria:
-* The website content is accurately and completely translated into the selected language.
-* The translation is reviewed by a professional translator or native speaker.
-* The translation is updated regularly to ensure accuracy.
-* Negative acceptance criteria:
-* The translation is incomplete or inaccurate, leading to confusion or incorrect information.
-* The translation is not updated regularly, leading to outdated or incorrect information.
-* The translation is automated and not reviewed by a professional translator or native speaker.
+* Positive Acceptance Criteria:
+* The website's symbols, dates, and time formatting are reviewed to ensure that they are used correctly and consistently across different languages.
+* Any necessary changes to the symbols, dates, and time formatting are implemented in a way that preserves the meaning and accuracy of the information.
+* The website has a clear policy for handling any language-related issues that may arise, including taking prompt action to address any user complaints or feedback.
+* Negative Acceptance Criteria:
+* The symbols, dates, and time formatting on the website are not reviewed for accuracy and consistency across different languages, potentially leading to confusion or errors.
+* Changes to the symbols, dates, and time formatting are implemented in a way that results in inaccurate or misleading information.
+* The website does not have a clear policy for handling language-related issues, or fails to address user complaints or feedback in a timely manner, potentially leading to a poor user experience.
 
 8.) As a user with accessibility needs, I want the internationalization features to be accessible and compatible with assistive technologies, so that I can use the website without barriers.
 * Priority: low
