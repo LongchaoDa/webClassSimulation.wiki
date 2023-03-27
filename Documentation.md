@@ -1,10 +1,20 @@
-Welcome to the webClassSimulation wiki!
+# Project Documentation
 
-Themes:
+## Themes:<br/>
+Continuous Improvement: This emphasizes the importance of continuously improving processes, workflows, and practices in software development. By focusing on quality assurance, user experience, deployment, and documentation, the team can identify areas for improvement and make measurable changes to enhance the overall development process.<br/>
 
-Initiatives:
+Collaboration and Knowledge Sharing: The four initiatives could also be grouped under this theme, which highlights the importance of collaboration and knowledge sharing in software development. By working together to test, deploy, and document the project, the team can build a shared understanding of the project's goals, challenges, and successes, and create a culture of learning and growth.<br/>
 
-Epics and User Stories:
+## Initiatives:<br/>
+1.) Quality Assurance and Testing Initiative: This initiative could focus on Epics 1, 2, 3, 4, 7, 10, and 12, which involve conducting research, making changes, testing, and resolving issues.<br/>
+
+2.) User Experience and Design Initiative: This initiative could focus on Epics 5 and 6, which involve developing a responsive content template and homepage, and implementing GDPR requirements with Google Analytics.<br/>
+
+3.) Deployment and Infrastructure Initiative: This initiative could focus on Epics 8, 9, and 10, which involve setting up deployments, measuring deployment and test times, and researching and implementing improvements.<br/>
+
+4.) Documentation and Knowledge Sharing Initiative: This initiative could focus on Epics 11 and 12, which involve creating easy-to-understand and reliable instructions for installing the project, deploying the project, and setting up the development server.<br/>
+
+## Epics and User Stories:
 
 ### **Epic 1: Conduct legal research for the website, implement necessary changes, perform testing and resolve any issues that arise.**
 
