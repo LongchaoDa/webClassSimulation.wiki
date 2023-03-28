@@ -173,7 +173,7 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 11.) As a user navigating the website, I want the page titles and descriptions to accurately reflect the content of each page, so that I can quickly determine whether the page is relevant to my search.
 * Priority: medium
 * effort: medium
-* Story Points: 3
+* Story Points: 5
 * Positive acceptance criteria:
 * Each page on the website has a clear and accurate title that reflects the content of the page.
 * The descriptions of each page accurately summarize the content of the page.
@@ -682,4 +682,12 @@ well-organized and visually appealing, so that I can easily find the information
 * Any manual steps in the deployment process should be prone to error or inconsistencies.
 * The deployment process should be time-consuming or require too much effort to complete.
 * The deployment process should be difficult to follow or understand.
+
+49.) As a website owner, I want to have an extra page to show the maintenance people's information so the visitors could directly contact them if they have any issues regarding the running of the system of the cooperation.
+* Priority level: Mid
+* Story points: 7
+* Positive acceptance criteria: 
+* The contact page should be successfully deployed and could be visited by any platform.
+* Negative acceptance criteria: 
+* The page fails to load and could not be able to see from a specific platform.
 
