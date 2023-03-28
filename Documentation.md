@@ -269,7 +269,7 @@ User Story 4: As a website owner, I want to make sure the content complies with 
 well-organized and visually appealing, so that I can easily find the information I need.
 * Priority: high
 * Effort: medium
-* Story Points: 8
+* Story Points: 13
 * Positive:
 * Homepage content is clearly organized and easy to scan, with headings and visual cues to guide users to relevant information.
 * Website design is visually appealing and engaging, with appropriate use of colors, images, and typography.
